@@ -1,12 +1,11 @@
 class Solution:
-    def maxSubArray(self, nums: List[int]) -> int:
-        max = float('-inf')
+    def maxSubArray(self, nums: list[int]) -> int:
+        maxi = float('-inf')
         sum = 0
         for i in nums:
             sum += i
-            if sum > max:
-                max = sum
+            if sum > maxi:
+                maxi = sum
             if sum < 0:
                 sum = 0
-
-        return max
+        return maxi
