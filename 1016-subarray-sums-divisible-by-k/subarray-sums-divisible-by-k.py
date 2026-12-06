@@ -3,7 +3,7 @@ class Solution:
         map = {0:1}
         count = 0
         prefixsum = 0
-        for i in range(len(nums)):
+        for i in range(0,len(nums)):
             prefixsum += nums[i]
             rem = prefixsum%k
             if rem in map:
